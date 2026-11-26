@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+}
+.small{
+    background-color: red;
+    display: none;
+    color:white;
+
+}
+.big{
+    background-color: green;
+    color:white;
+    font-size:42px;
+    padding:5px 10px;
+
+}
+.content{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+@media (max-width:768px){
+    .content{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .small{
+        display: block;
+        padding:5px 10px;
+        color: white;
+        font-size: 42px;
+    }
+    .big{
+        display: none;
+    }
+}

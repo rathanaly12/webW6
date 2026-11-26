@@ -1,0 +1,100 @@
+*{
+    margin:0;
+    padding: 0;
+
+}
+header{
+    background-color: black;
+    color:white;
+    height: 100%;
+    padding:20px 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-size:1rem;
+}
+.main-content{
+    background-color: pink;
+    color:white;
+    height: 100%;
+    padding: 20px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;
+
+}
+.Sidebar{
+    background-color: blue;
+    height: 100%;
+    padding: 20px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;
+
+}
+footer{
+    background-color: black;
+    color:white;
+    height: 100%;
+    padding:20px 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+body{
+    background-color: gray;
+}
+@media (min-width:600px){
+    .content{
+        display: flex;
+        flex-direction: row;
+        gap:10px;
+    }
+    .main-content{
+        flex-grow: 1;
+        width: auto;
+    }
+    .Sidebar{
+        flex-grow: 1;
+        width: auto;
+    }
+}
+@media (min-width:900px){
+    .content{
+        display: flex;
+        flex-direction: row;
+        gap:10px;
+    }
+    header{
+        padding :40px 40px;
+        font-size: 1.4rem;
+    }
+    footer{
+        padding:40px 40px;
+        font-size:1.4rem;
+    }
+    .main-content{
+        flex-grow: 3;
+        padding:10px;
+    }
+    .Sidebar{
+        flex-grow:1;
+        padding:10px;
+    }
+}
